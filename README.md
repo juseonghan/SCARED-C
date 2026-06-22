@@ -6,7 +6,7 @@ The SCARED dataset is a widely used benchmark for endoscopic depth estimation, o
 ## Usage
 You should only consider running this code if you're interested in re-running COLMAP and/or the scale recovery/reformatting scripts. Due to space constraints, we are unable to provide COLMAP output files. Note that running COLMAP at the original resolution (1024 x 1280) took numerous weeks to complete. 
 
-The only real dependency is COLMAP, which you can install [here](https://colmap.github.io/install.html). Then, you can run
+The only real dependency is COLMAP, which you can install [here](https://colmap.github.io/install.html) and FFmpeg. Then, you can run
 
 ```
 $ chmod +x run_colmap.sh
